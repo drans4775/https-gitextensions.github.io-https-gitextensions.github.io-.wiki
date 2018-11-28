@@ -1,1 +1,0 @@
-[clone wiki git](https://github.com/drans4775/https-gitextensions.github.io-https-gitextensions.github.io-/wiki)![clone mediawiki](https://github.com/drans4775/https-gitextensions.github.io-https-gitextensions.github.io-/wiki)
